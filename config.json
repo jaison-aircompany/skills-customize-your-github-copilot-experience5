@@ -72,6 +72,20 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "listas-dicionarios-ranking",
+      "title": "Listas e Dicionarios na Pratica: Ranking de Notas",
+      "description": "Pratique listas e dicionarios criando ranking, media da turma e busca do melhor estudante.",
+      "path": "assignments/listas-dicionarios-ranking",
+      "dueDate": "2026-08-18",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter-code.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
